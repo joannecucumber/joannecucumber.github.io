@@ -1,0 +1,25 @@
+.product-grid .product-capabilities {
+  position: absolute;
+  z-index: 2;
+  inset: auto 14px 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  color: #282d2b;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.4;
+  pointer-events: none;
+}
+.product-grid .product-capabilities > li {
+  margin: 0;
+  padding: 5px 10px;
+  border: 1px solid rgb(255 255 255 / 65%);
+  border-radius: 999px !important;
+  background: rgb(255 255 255 / 78%);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}
